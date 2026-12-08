@@ -1,0 +1,14 @@
+code,name,department_code,btech_year,is_c_programming
+CSE101,C language,CSE,1,TRUE
+CSE202,Oops with C++,CSE,2,FALSE
+CSE204,DAA,CSE,2,FALSE
+CSE301,Computer Networks,CSE,3,FALSE
+CSE302,Operating Systems,CSE,3,FALSE
+CSE303,Machine Learning,CSE,3,FALSE
+CSE305,Computer Organisation and Architecture,CSE,3,FALSE
+CSE309,Advanced Java Programming,CSE,3,FALSE
+CSE457,Deep Learning,CSE,4,FALSE
+CSE401,Coding Skills-3,CSE,4,FALSE
+CSE461,Vulnerability Analysis and Cyber Forensics,CSE,4,FALSE
+CSE465,Principles of Big Data Management,CSE,4,FALSE
+CSE469,Edge Computing,CSE,4,FALSE

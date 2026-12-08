@@ -1,0 +1,201 @@
+registration_number,full_name,email,department_code,degree_program,enrollment_year,guide_employee_id,research_area,is_eligible
+MT2026001,Aarav Sharma,mt2026001@univ.edu,CSE,MTECH,2026,FAC001,C Programming,TRUE
+MT2026002,Vivaan Sharma,mt2026002@univ.edu,CSE,MTECH,2026,FAC002,Cyber Security,TRUE
+MT2026003,Aditya Sharma,mt2026003@univ.edu,CSE,MTECH,2026,FAC003,Theoretical Computer Science,TRUE
+MT2026004,Vihaan Sharma,mt2026004@univ.edu,CSE,MTECH,2026,FAC004,Computer Organisation and Architecture,TRUE
+MT2026005,Arjun Sharma,mt2026005@univ.edu,CSE,MTECH,2026,FAC005,Computer Networks,TRUE
+MT2026006,Sai Sharma,mt2026006@univ.edu,CSE,MTECH,2026,FAC006,Algorithms,TRUE
+MT2026007,Reyansh Sharma,mt2026007@univ.edu,CSE,MTECH,2026,FAC007,Machine Learning,TRUE
+MT2026008,Ayaan Sharma,mt2026008@univ.edu,CSE,MTECH,2026,FAC008,Deep Learning,TRUE
+MT2026009,Krishna Sharma,mt2026009@univ.edu,CSE,MTECH,2026,FAC009,Oops with C++,TRUE
+MT2026010,Ishaan Sharma,mt2026010@univ.edu,CSE,MTECH,2026,FAC010,Operating Systems,TRUE
+MT2026011,Shaurya Sharma,mt2026011@univ.edu,CSE,MTECH,2026,FAC011,Artificial Intelligence,TRUE
+MT2026012,Atharv Sharma,mt2026012@univ.edu,CSE,MTECH,2026,FAC012,Cyber Forensics,TRUE
+MT2026013,Advik Sharma,mt2026013@univ.edu,CSE,MTECH,2026,FAC013,Distributed Systems,TRUE
+MT2026014,Pranav Sharma,mt2026014@univ.edu,CSE,MTECH,2026,FAC014,Computer Graphics,TRUE
+MT2026015,Advaith Sharma,mt2026015@univ.edu,CSE,MTECH,2026,FAC015,Advanced Java Programming,TRUE
+MT2026016,Aaryan Sharma,mt2026016@univ.edu,CSE,MTECH,2026,FAC016,Compilers,TRUE
+MT2026017,Dhruv Sharma,mt2026017@univ.edu,CSE,MTECH,2026,FAC017,Artificial Intelligence,TRUE
+MT2026018,Kabir Sharma,mt2026018@univ.edu,CSE,MTECH,2026,FAC018,Algorithms,TRUE
+MT2026019,Ritvik Sharma,mt2026019@univ.edu,CSE,MTECH,2026,FAC019,Big Data Management,TRUE
+MT2026020,Darsh Sharma,mt2026020@univ.edu,CSE,MTECH,2026,FAC020,Information Theory,TRUE
+MT2026021,Ananya Sharma,mt2026021@univ.edu,CSE,MTECH,2026,FAC021,Algorithms,TRUE
+MT2026022,Diya Sharma,mt2026022@univ.edu,CSE,MTECH,2026,FAC022,Computer Architecture,TRUE
+MT2026023,Gauri Sharma,mt2026023@univ.edu,CSE,MTECH,2026,FAC023,Operating Systems,TRUE
+MT2026024,Isha Sharma,mt2026024@univ.edu,CSE,MTECH,2026,FAC024,Edge Computing,TRUE
+MT2026025,Kavya Sharma,mt2026025@univ.edu,CSE,MTECH,2026,FAC025,Algorithms,TRUE
+MT2026026,Khushi Sharma,mt2026026@univ.edu,CSE,MTECH,2026,FAC026,Big Data Management,TRUE
+MT2026027,Mira Sharma,mt2026027@univ.edu,CSE,MTECH,2026,FAC027,DAA,TRUE
+MT2026028,Navya Sharma,mt2026028@univ.edu,CSE,MTECH,2026,FAC028,Theoretical Computing,TRUE
+MT2026029,Pari Sharma,mt2026029@univ.edu,CSE,MTECH,2026,FAC029,Complexity,TRUE
+MT2026030,Prisha Sharma,mt2026030@univ.edu,CSE,MTECH,2026,FAC030,Machine Learning,TRUE
+MT2026031,Riya Sharma,mt2026031@univ.edu,CSE,MTECH,2026,FAC001,C Programming,TRUE
+MT2026032,Sara Sharma,mt2026032@univ.edu,CSE,MTECH,2026,FAC002,Cyber Security,TRUE
+MT2026033,Tanvi Sharma,mt2026033@univ.edu,CSE,MTECH,2026,FAC003,Theoretical Computer Science,TRUE
+MT2026034,Vanya Sharma,mt2026034@univ.edu,CSE,MTECH,2026,FAC004,Computer Organisation and Architecture,TRUE
+MT2026035,Zoya Sharma,mt2026035@univ.edu,CSE,MTECH,2026,FAC005,Computer Networks,TRUE
+MT2026036,Aditi Sharma,mt2026036@univ.edu,CSE,MTECH,2026,FAC006,Algorithms,TRUE
+MT2026037,Bhavna Sharma,mt2026037@univ.edu,CSE,MTECH,2026,FAC007,Machine Learning,TRUE
+MT2026038,Chetana Sharma,mt2026038@univ.edu,CSE,MTECH,2026,FAC008,Deep Learning,TRUE
+MT2026039,Divya Sharma,mt2026039@univ.edu,CSE,MTECH,2026,FAC009,Oops with C++,TRUE
+MT2026040,Esha Sharma,mt2026040@univ.edu,CSE,MTECH,2026,FAC010,Operating Systems,TRUE
+MT2026041,Falguni Sharma,mt2026041@univ.edu,CSE,MTECH,2026,FAC011,Artificial Intelligence,TRUE
+MT2026042,Harini Sharma,mt2026042@univ.edu,CSE,MTECH,2026,FAC012,Cyber Forensics,TRUE
+MT2026043,Janani Sharma,mt2026043@univ.edu,CSE,MTECH,2026,FAC013,Distributed Systems,TRUE
+MT2026044,Kavita Sharma,mt2026044@univ.edu,CSE,MTECH,2026,FAC014,Computer Graphics,TRUE
+MT2026045,Lavanya Sharma,mt2026045@univ.edu,CSE,MTECH,2026,FAC015,Advanced Java Programming,TRUE
+MT2026046,Meera Sharma,mt2026046@univ.edu,CSE,MTECH,2026,FAC016,Compilers,TRUE
+MT2026047,Nandini Sharma,mt2026047@univ.edu,CSE,MTECH,2026,FAC017,Artificial Intelligence,TRUE
+MT2026048,Pooja Sharma,mt2026048@univ.edu,CSE,MTECH,2026,FAC018,Algorithms,TRUE
+MT2026049,Radha Sharma,mt2026049@univ.edu,CSE,MTECH,2026,FAC019,Big Data Management,TRUE
+MT2026050,Sneha Sharma,mt2026050@univ.edu,CSE,MTECH,2026,FAC020,Information Theory,TRUE
+MT2026051,Rohit Sharma,mt2026051@univ.edu,CSE,MTECH,2026,FAC021,Algorithms,TRUE
+MT2026052,Siddharth Sharma,mt2026052@univ.edu,CSE,MTECH,2026,FAC022,Computer Architecture,TRUE
+MT2026053,Varun Sharma,mt2026053@univ.edu,CSE,MTECH,2026,FAC023,Operating Systems,TRUE
+MT2026054,Yash Sharma,mt2026054@univ.edu,CSE,MTECH,2026,FAC024,Edge Computing,TRUE
+MT2026055,Abhinav Sharma,mt2026055@univ.edu,CSE,MTECH,2026,FAC025,Algorithms,TRUE
+MT2026056,Alok Sharma,mt2026056@univ.edu,CSE,MTECH,2026,FAC026,Big Data Management,TRUE
+MT2026057,Anil Sharma,mt2026057@univ.edu,CSE,MTECH,2026,FAC027,DAA,TRUE
+MT2026058,Bhuvan Sharma,mt2026058@univ.edu,CSE,MTECH,2026,FAC028,Theoretical Computing,TRUE
+MT2026059,Chirag Sharma,mt2026059@univ.edu,CSE,MTECH,2026,FAC029,Complexity,TRUE
+MT2026060,Deepak Sharma,mt2026060@univ.edu,CSE,MTECH,2026,FAC030,Machine Learning,TRUE
+MT2026061,Girish Sharma,mt2026061@univ.edu,CSE,MTECH,2026,FAC001,C Programming,TRUE
+MT2026062,Harish Sharma,mt2026062@univ.edu,CSE,MTECH,2026,FAC002,Cyber Security,TRUE
+MT2026063,Jatin Sharma,mt2026063@univ.edu,CSE,MTECH,2026,FAC003,Theoretical Computer Science,TRUE
+MT2026064,Karthik Sharma,mt2026064@univ.edu,CSE,MTECH,2026,FAC004,Computer Organisation and Architecture,TRUE
+MT2026065,Lokesh Sharma,mt2026065@univ.edu,CSE,MTECH,2026,FAC005,Computer Networks,TRUE
+MT2026066,Manoj Sharma,mt2026066@univ.edu,CSE,MTECH,2026,FAC006,Algorithms,TRUE
+MT2026067,Naveen Sharma,mt2026067@univ.edu,CSE,MTECH,2026,FAC007,Machine Learning,TRUE
+MT2026068,Omkar Sharma,mt2026068@univ.edu,CSE,MTECH,2026,FAC008,Deep Learning,TRUE
+MT2026069,Pawan Sharma,mt2026069@univ.edu,CSE,MTECH,2026,FAC009,Oops with C++,TRUE
+MT2026070,Rahul Sharma,mt2026070@univ.edu,CSE,MTECH,2026,FAC010,Operating Systems,TRUE
+MT2026071,Sachin Sharma,mt2026071@univ.edu,CSE,MTECH,2026,FAC011,Artificial Intelligence,TRUE
+MT2026072,Tarun Sharma,mt2026072@univ.edu,CSE,MTECH,2026,FAC012,Cyber Forensics,TRUE
+MT2026073,Umesh Sharma,mt2026073@univ.edu,CSE,MTECH,2026,FAC013,Distributed Systems,TRUE
+MT2026074,Vikas Sharma,mt2026074@univ.edu,CSE,MTECH,2026,FAC014,Computer Graphics,TRUE
+MT2026075,Waseem Sharma,mt2026075@univ.edu,CSE,MTECH,2026,FAC015,Advanced Java Programming,TRUE
+MT2026076,Yogesh Sharma,mt2026076@univ.edu,CSE,MTECH,2026,FAC016,Compilers,TRUE
+MT2025001,Amrita Sharma,mt2025001@univ.edu,CSE,MTECH,2025,FAC017,Artificial Intelligence,TRUE
+MT2025002,Deepa Sharma,mt2025002@univ.edu,CSE,MTECH,2025,FAC018,Algorithms,TRUE
+MT2025003,Geeta Sharma,mt2025003@univ.edu,CSE,MTECH,2025,FAC019,Big Data Management,TRUE
+MT2025004,Hema Sharma,mt2025004@univ.edu,CSE,MTECH,2025,FAC020,Information Theory,TRUE
+MT2025005,Aarav Verma,mt2025005@univ.edu,CSE,MTECH,2025,FAC021,Algorithms,TRUE
+MT2025006,Vivaan Verma,mt2025006@univ.edu,CSE,MTECH,2025,FAC022,Computer Architecture,TRUE
+MT2025007,Aditya Verma,mt2025007@univ.edu,CSE,MTECH,2025,FAC023,Operating Systems,TRUE
+MT2025008,Vihaan Verma,mt2025008@univ.edu,CSE,MTECH,2025,FAC024,Edge Computing,TRUE
+MT2025009,Arjun Verma,mt2025009@univ.edu,CSE,MTECH,2025,FAC025,Algorithms,TRUE
+MT2025010,Sai Verma,mt2025010@univ.edu,CSE,MTECH,2025,FAC026,Big Data Management,TRUE
+MT2025011,Reyansh Verma,mt2025011@univ.edu,CSE,MTECH,2025,FAC027,DAA,TRUE
+MT2025012,Ayaan Verma,mt2025012@univ.edu,CSE,MTECH,2025,FAC028,Theoretical Computing,TRUE
+MT2025013,Krishna Verma,mt2025013@univ.edu,CSE,MTECH,2025,FAC029,Complexity,TRUE
+MT2025014,Ishaan Verma,mt2025014@univ.edu,CSE,MTECH,2025,FAC030,Machine Learning,TRUE
+MT2025015,Shaurya Verma,mt2025015@univ.edu,CSE,MTECH,2025,FAC001,C Programming,TRUE
+MT2025016,Atharv Verma,mt2025016@univ.edu,CSE,MTECH,2025,FAC002,Cyber Security,TRUE
+MT2025017,Advik Verma,mt2025017@univ.edu,CSE,MTECH,2025,FAC003,Theoretical Computer Science,TRUE
+MT2025018,Pranav Verma,mt2025018@univ.edu,CSE,MTECH,2025,FAC004,Computer Organisation and Architecture,TRUE
+MT2025019,Advaith Verma,mt2025019@univ.edu,CSE,MTECH,2025,FAC005,Computer Networks,TRUE
+MT2025020,Aaryan Verma,mt2025020@univ.edu,CSE,MTECH,2025,FAC006,Algorithms,TRUE
+MT2025021,Dhruv Verma,mt2025021@univ.edu,CSE,MTECH,2025,FAC007,Machine Learning,TRUE
+MT2025022,Kabir Verma,mt2025022@univ.edu,CSE,MTECH,2025,FAC008,Deep Learning,TRUE
+MT2025023,Ritvik Verma,mt2025023@univ.edu,CSE,MTECH,2025,FAC009,Oops with C++,TRUE
+MT2025024,Darsh Verma,mt2025024@univ.edu,CSE,MTECH,2025,FAC010,Operating Systems,TRUE
+PHD2026001,Umesh Verma,phd2026001@univ.edu,CSE,PHD,2026,FAC003,Theoretical Computer Science,TRUE
+PHD2026002,Vikas Verma,phd2026002@univ.edu,CSE,PHD,2026,FAC004,Computer Organisation and Architecture,TRUE
+PHD2026003,Waseem Verma,phd2026003@univ.edu,CSE,PHD,2026,FAC005,Computer Networks,TRUE
+PHD2026004,Yogesh Verma,phd2026004@univ.edu,CSE,PHD,2026,FAC006,Algorithms,TRUE
+PHD2026005,Amrita Verma,phd2026005@univ.edu,CSE,PHD,2026,FAC007,Machine Learning,TRUE
+PHD2026006,Deepa Verma,phd2026006@univ.edu,CSE,PHD,2026,FAC008,Deep Learning,TRUE
+PHD2026007,Geeta Verma,phd2026007@univ.edu,CSE,PHD,2026,FAC009,Oops with C++,TRUE
+PHD2026008,Hema Verma,phd2026008@univ.edu,CSE,PHD,2026,FAC010,Operating Systems,TRUE
+PHD2026009,Aarav Patel,phd2026009@univ.edu,CSE,PHD,2026,FAC011,Artificial Intelligence,TRUE
+PHD2026010,Vivaan Patel,phd2026010@univ.edu,CSE,PHD,2026,FAC012,Cyber Forensics,TRUE
+PHD2026011,Aditya Patel,phd2026011@univ.edu,CSE,PHD,2026,FAC013,Distributed Systems,TRUE
+PHD2026012,Vihaan Patel,phd2026012@univ.edu,CSE,PHD,2026,FAC014,Computer Graphics,TRUE
+PHD2026013,Arjun Patel,phd2026013@univ.edu,CSE,PHD,2026,FAC015,Advanced Java Programming,TRUE
+PHD2026014,Sai Patel,phd2026014@univ.edu,CSE,PHD,2026,FAC016,Compilers,TRUE
+PHD2026015,Reyansh Patel,phd2026015@univ.edu,CSE,PHD,2026,FAC017,Artificial Intelligence,TRUE
+PHD2026016,Ayaan Patel,phd2026016@univ.edu,CSE,PHD,2026,FAC018,Algorithms,TRUE
+PHD2026017,Krishna Patel,phd2026017@univ.edu,CSE,PHD,2026,FAC019,Big Data Management,TRUE
+PHD2026018,Ishaan Patel,phd2026018@univ.edu,CSE,PHD,2026,FAC020,Information Theory,TRUE
+PHD2026019,Shaurya Patel,phd2026019@univ.edu,CSE,PHD,2026,FAC021,Algorithms,TRUE
+PHD2026020,Atharv Patel,phd2026020@univ.edu,CSE,PHD,2026,FAC022,Computer Architecture,TRUE
+PHD2026021,Advik Patel,phd2026021@univ.edu,CSE,PHD,2026,FAC023,Operating Systems,TRUE
+PHD2026022,Pranav Patel,phd2026022@univ.edu,CSE,PHD,2026,FAC024,Edge Computing,TRUE
+PHD2026023,Advaith Patel,phd2026023@univ.edu,CSE,PHD,2026,FAC025,Algorithms,TRUE
+PHD2026024,Aaryan Patel,phd2026024@univ.edu,CSE,PHD,2026,FAC026,Big Data Management,TRUE
+PHD2026025,Dhruv Patel,phd2026025@univ.edu,CSE,PHD,2026,FAC027,DAA,TRUE
+PHD2026026,Kabir Patel,phd2026026@univ.edu,CSE,PHD,2026,FAC028,Theoretical Computing,TRUE
+PHD2026027,Ritvik Patel,phd2026027@univ.edu,CSE,PHD,2026,FAC029,Complexity,TRUE
+PHD2026028,Darsh Patel,phd2026028@univ.edu,CSE,PHD,2026,FAC030,Machine Learning,TRUE
+PHD2026029,Ananya Patel,phd2026029@univ.edu,CSE,PHD,2026,FAC001,C Programming,TRUE
+PHD2026030,Diya Patel,phd2026030@univ.edu,CSE,PHD,2026,FAC002,Cyber Security,TRUE
+PHD2026031,Gauri Patel,phd2026031@univ.edu,CSE,PHD,2026,FAC003,Theoretical Computer Science,TRUE
+PHD2026032,Isha Patel,phd2026032@univ.edu,CSE,PHD,2026,FAC004,Computer Organisation and Architecture,TRUE
+PHD2026033,Kavya Patel,phd2026033@univ.edu,CSE,PHD,2026,FAC005,Computer Networks,TRUE
+PHD2026034,Khushi Patel,phd2026034@univ.edu,CSE,PHD,2026,FAC006,Algorithms,TRUE
+PHD2026035,Mira Patel,phd2026035@univ.edu,CSE,PHD,2026,FAC007,Machine Learning,TRUE
+PHD2026036,Navya Patel,phd2026036@univ.edu,CSE,PHD,2026,FAC008,Deep Learning,TRUE
+PHD2026037,Pari Patel,phd2026037@univ.edu,CSE,PHD,2026,FAC009,Oops with C++,TRUE
+PHD2026038,Prisha Patel,phd2026038@univ.edu,CSE,PHD,2026,FAC010,Operating Systems,TRUE
+PHD2026039,Riya Patel,phd2026039@univ.edu,CSE,PHD,2026,FAC011,Artificial Intelligence,TRUE
+PHD2026040,Sara Patel,phd2026040@univ.edu,CSE,PHD,2026,FAC012,Cyber Forensics,TRUE
+PHD2026041,Tanvi Patel,phd2026041@univ.edu,CSE,PHD,2026,FAC013,Distributed Systems,TRUE
+PHD2026042,Vanya Patel,phd2026042@univ.edu,CSE,PHD,2026,FAC014,Computer Graphics,TRUE
+PHD2025001,Zoya Patel,phd2025001@univ.edu,CSE,PHD,2025,FAC015,Advanced Java Programming,TRUE
+PHD2025002,Aditi Patel,phd2025002@univ.edu,CSE,PHD,2025,FAC016,Compilers,TRUE
+PHD2025003,Bhavna Patel,phd2025003@univ.edu,CSE,PHD,2025,FAC017,Artificial Intelligence,TRUE
+PHD2025004,Chetana Patel,phd2025004@univ.edu,CSE,PHD,2025,FAC018,Algorithms,TRUE
+PHD2025005,Divya Patel,phd2025005@univ.edu,CSE,PHD,2025,FAC019,Big Data Management,TRUE
+PHD2025006,Esha Patel,phd2025006@univ.edu,CSE,PHD,2025,FAC020,Information Theory,TRUE
+PHD2025007,Falguni Patel,phd2025007@univ.edu,CSE,PHD,2025,FAC021,Algorithms,TRUE
+PHD2025008,Harini Patel,phd2025008@univ.edu,CSE,PHD,2025,FAC022,Computer Architecture,TRUE
+PHD2025009,Janani Patel,phd2025009@univ.edu,CSE,PHD,2025,FAC023,Operating Systems,TRUE
+PHD2025010,Kavita Patel,phd2025010@univ.edu,CSE,PHD,2025,FAC024,Edge Computing,TRUE
+PHD2025011,Lavanya Patel,phd2025011@univ.edu,CSE,PHD,2025,FAC025,Algorithms,TRUE
+PHD2025012,Meera Patel,phd2025012@univ.edu,CSE,PHD,2025,FAC026,Big Data Management,TRUE
+PHD2025013,Nandini Patel,phd2025013@univ.edu,CSE,PHD,2025,FAC027,DAA,TRUE
+PHD2025014,Pooja Patel,phd2025014@univ.edu,CSE,PHD,2025,FAC028,Theoretical Computing,TRUE
+PHD2025015,Radha Patel,phd2025015@univ.edu,CSE,PHD,2025,FAC029,Complexity,TRUE
+PHD2025016,Sneha Patel,phd2025016@univ.edu,CSE,PHD,2025,FAC030,Machine Learning,TRUE
+PHD2025017,Rohit Patel,phd2025017@univ.edu,CSE,PHD,2025,FAC001,C Programming,TRUE
+PHD2025018,Siddharth Patel,phd2025018@univ.edu,CSE,PHD,2025,FAC002,Cyber Security,TRUE
+PHD2025019,Varun Patel,phd2025019@univ.edu,CSE,PHD,2025,FAC003,Theoretical Computer Science,TRUE
+PHD2025020,Yash Patel,phd2025020@univ.edu,CSE,PHD,2025,FAC004,Computer Organisation and Architecture,TRUE
+PHD2025021,Abhinav Patel,phd2025021@univ.edu,CSE,PHD,2025,FAC005,Computer Networks,TRUE
+PHD2025022,Alok Patel,phd2025022@univ.edu,CSE,PHD,2025,FAC006,Algorithms,TRUE
+PHD2025023,Anil Patel,phd2025023@univ.edu,CSE,PHD,2025,FAC007,Machine Learning,TRUE
+PHD2025024,Bhuvan Patel,phd2025024@univ.edu,CSE,PHD,2025,FAC008,Deep Learning,TRUE
+PHD2025025,Chirag Patel,phd2025025@univ.edu,CSE,PHD,2025,FAC009,Oops with C++,TRUE
+PHD2025026,Deepak Patel,phd2025026@univ.edu,CSE,PHD,2025,FAC010,Operating Systems,TRUE
+PHD2025027,Girish Patel,phd2025027@univ.edu,CSE,PHD,2025,FAC011,Artificial Intelligence,TRUE
+PHD2025028,Harish Patel,phd2025028@univ.edu,CSE,PHD,2025,FAC012,Cyber Forensics,TRUE
+PHD2025029,Jatin Patel,phd2025029@univ.edu,CSE,PHD,2025,FAC013,Distributed Systems,TRUE
+PHD2025030,Karthik Patel,phd2025030@univ.edu,CSE,PHD,2025,FAC014,Computer Graphics,TRUE
+PHD2025031,Lokesh Patel,phd2025031@univ.edu,CSE,PHD,2025,FAC015,Advanced Java Programming,TRUE
+PHD2025032,Manoj Patel,phd2025032@univ.edu,CSE,PHD,2025,FAC016,Compilers,TRUE
+PHD2025033,Naveen Patel,phd2025033@univ.edu,CSE,PHD,2025,FAC017,Artificial Intelligence,TRUE
+PHD2025034,Omkar Patel,phd2025034@univ.edu,CSE,PHD,2025,FAC018,Algorithms,TRUE
+PHD2025035,Pawan Patel,phd2025035@univ.edu,CSE,PHD,2025,FAC019,Big Data Management,TRUE
+PHD2025036,Rahul Patel,phd2025036@univ.edu,CSE,PHD,2025,FAC020,Information Theory,TRUE
+PHD2025037,Sachin Patel,phd2025037@univ.edu,CSE,PHD,2025,FAC021,Algorithms,TRUE
+PHD2025038,Tarun Patel,phd2025038@univ.edu,CSE,PHD,2025,FAC022,Computer Architecture,TRUE
+PHD2025039,Umesh Patel,phd2025039@univ.edu,CSE,PHD,2025,FAC023,Operating Systems,TRUE
+PHD2025040,Vikas Patel,phd2025040@univ.edu,CSE,PHD,2025,FAC024,Edge Computing,TRUE
+PHD2025041,Waseem Patel,phd2025041@univ.edu,CSE,PHD,2025,FAC025,Algorithms,TRUE
+PHD2025042,Yogesh Patel,phd2025042@univ.edu,CSE,PHD,2025,FAC026,Big Data Management,TRUE
+PHD2024001,Amrita Patel,phd2024001@univ.edu,CSE,PHD,2024,FAC027,DAA,TRUE
+PHD2024002,Deepa Patel,phd2024002@univ.edu,CSE,PHD,2024,FAC028,Theoretical Computing,TRUE
+PHD2024003,Geeta Patel,phd2024003@univ.edu,CSE,PHD,2024,FAC029,Complexity,TRUE
+PHD2024004,Hema Patel,phd2024004@univ.edu,CSE,PHD,2024,FAC030,Machine Learning,TRUE
+PHD2024005,Aarav Reddy,phd2024005@univ.edu,CSE,PHD,2024,FAC001,C Programming,TRUE
+PHD2024006,Vivaan Reddy,phd2024006@univ.edu,CSE,PHD,2024,FAC002,Cyber Security,TRUE
+PHD2024007,Aditya Reddy,phd2024007@univ.edu,CSE,PHD,2024,FAC003,Theoretical Computer Science,TRUE
+PHD2024008,Vihaan Reddy,phd2024008@univ.edu,CSE,PHD,2024,FAC004,Computer Organisation and Architecture,TRUE
+PHD2024009,Arjun Reddy,phd2024009@univ.edu,CSE,PHD,2024,FAC005,Computer Networks,TRUE
+PHD2024010,Sai Reddy,phd2024010@univ.edu,CSE,PHD,2024,FAC006,Algorithms,TRUE
+PHD2024011,Reyansh Reddy,phd2024011@univ.edu,CSE,PHD,2024,FAC007,Machine Learning,TRUE
+PHD2024012,Ayaan Reddy,phd2024012@univ.edu,CSE,PHD,2024,FAC008,Deep Learning,TRUE
+PHD2024013,Krishna Reddy,phd2024013@univ.edu,CSE,PHD,2024,FAC009,Oops with C++,TRUE
+PHD2024014,Ishaan Reddy,phd2024014@univ.edu,CSE,PHD,2024,FAC010,Operating Systems,TRUE
+PHD2024015,Shaurya Reddy,phd2024015@univ.edu,CSE,PHD,2024,FAC011,Artificial Intelligence,TRUE
+PHD2024016,Atharv Reddy,phd2024016@univ.edu,CSE,PHD,2024,FAC012,Cyber Forensics,TRUE
